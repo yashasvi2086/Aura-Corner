@@ -1,0 +1,496 @@
+:root {
+  /* Default Theme 1: Cosmic Starlight */
+  --bg-gradient: linear-gradient(135deg, #0d0b26 0%, #1a103c 40%, #2b1055 70%, #461466 100%);
+  --app-bg: #0b091a;
+  --card-bg: rgba(26, 21, 56, 0.65);
+  --card-border: rgba(255, 255, 255, 0.15);
+  --card-glow: rgba(147, 51, 234, 0.25);
+  
+  --header-gradient: linear-gradient(135deg, #6366f1 0%, #a855f7 50%, #ec4899 100%);
+  --accent-color: #ec4899;
+  --accent-hover: #f472b6;
+  --accent-light: rgba(236, 72, 153, 0.15);
+  --accent-glow: rgba(236, 72, 153, 0.4);
+  
+  --sidebar-bg: rgba(15, 12, 35, 0.7);
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  
+  --badge-total-bg: rgba(99, 102, 241, 0.25);
+  --badge-remaining-bg: rgba(236, 72, 153, 0.25);
+  --badge-done-bg: rgba(34, 197, 94, 0.25);
+  
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+  --font-handwriting: 'Caveat', cursive;
+}
+
+/* Theme 2: Studio Ghibli (Anime Meadow Vibe) */
+[data-theme="ghibli"] {
+  --bg-gradient: linear-gradient(135deg, #0f2b23 0%, #1b4b3e 40%, #266b57 70%, #3ca082 100%);
+  --app-bg: #0b1f1a;
+  --card-bg: rgba(24, 66, 54, 0.7);
+  --card-border: rgba(187, 247, 208, 0.25);
+  --card-glow: rgba(74, 222, 128, 0.25);
+  
+  --header-gradient: linear-gradient(135deg, #38bdf8 0%, #34d399 50%, #facc15 100%);
+  --accent-color: #34d399;
+  --accent-hover: #6ee7b7;
+  --accent-light: rgba(52, 211, 153, 0.18);
+  --accent-glow: rgba(52, 211, 153, 0.45);
+  
+  --sidebar-bg: rgba(11, 31, 26, 0.75);
+  --text-primary: #f0fdf4;
+  --text-secondary: #bbf7d0;
+  --text-muted: #86efac;
+}
+
+/* Theme 3: Underwater Realm */
+[data-theme="underwater"] {
+  --bg-gradient: linear-gradient(135deg, #031327 0%, #062846 40%, #0a436c 70%, #0e6496 100%);
+  --app-bg: #020c1a;
+  --card-bg: rgba(6, 40, 70, 0.7);
+  --card-border: rgba(125, 211, 252, 0.2);
+  --card-glow: rgba(56, 189, 248, 0.3);
+  
+  --header-gradient: linear-gradient(135deg, #0284c7 0%, #06b6d4 50%, #2dd4bf 100%);
+  --accent-color: #38bdf8;
+  --accent-hover: #7dd3fc;
+  --accent-light: rgba(56, 189, 248, 0.18);
+  --accent-glow: rgba(56, 189, 248, 0.45);
+  
+  --sidebar-bg: rgba(2, 12, 26, 0.75);
+  --text-primary: #f0f9ff;
+  --text-secondary: #bae6fd;
+  --text-muted: #7dd3fc;
+}
+
+/* Theme 4: Nature Botanical */
+[data-theme="nature"] {
+  --bg-gradient: linear-gradient(135deg, #1c1917 0%, #292524 40%, #44403c 70%, #57534e 100%);
+  --app-bg: #141210;
+  --card-bg: rgba(41, 37, 36, 0.75);
+  --card-border: rgba(253, 224, 71, 0.2);
+  --card-glow: rgba(250, 204, 21, 0.2);
+  
+  --header-gradient: linear-gradient(135deg, #84cc16 0%, #eab308 50%, #f97316 100%);
+  --accent-color: #a3e635;
+  --accent-hover: #bef264;
+  --accent-light: rgba(163, 230, 53, 0.18);
+  --accent-glow: rgba(163, 230, 53, 0.45);
+  
+  --sidebar-bg: rgba(20, 18, 16, 0.8);
+  --text-primary: #fefce8;
+  --text-secondary: #fef08a;
+  --text-muted: #ca8a04;
+}
+
+/* Theme 5: Sweet Dessert */
+[data-theme="dessert"] {
+  --bg-gradient: linear-gradient(135deg, #2e1022 0%, #4c1d3a 40%, #6b2952 70%, #8b3469 100%);
+  --app-bg: #1f0b17;
+  --card-bg: rgba(76, 29, 58, 0.7);
+  --card-border: rgba(244, 114, 182, 0.25);
+  --card-glow: rgba(244, 114, 182, 0.3);
+  
+  --header-gradient: linear-gradient(135deg, #f472b6 0%, #fb7185 50%, #c084fc 100%);
+  --accent-color: #f472b6;
+  --accent-hover: #fbcfe8;
+  --accent-light: rgba(244, 114, 182, 0.2);
+  --accent-glow: rgba(244, 114, 182, 0.45);
+  
+  --sidebar-bg: rgba(31, 11, 23, 0.75);
+  --text-primary: #fdf2f8;
+  --text-secondary: #fbcfe8;
+  --text-muted: #f472b6;
+}
+
+/* Theme 6: Vaporwave Sunset */
+[data-theme="vaporwave"] {
+  --bg-gradient: linear-gradient(135deg, #18092c 0%, #30104f 40%, #511674 70%, #761b9a 100%);
+  --app-bg: #10061e;
+  --card-bg: rgba(48, 16, 79, 0.7);
+  --card-border: rgba(236, 72, 153, 0.25);
+  --card-glow: rgba(236, 72, 153, 0.35);
+  
+  --header-gradient: linear-gradient(135deg, #ec4899 0%, #a855f7 50%, #06b6d4 100%);
+  --accent-color: #06b6d4;
+  --accent-hover: #67e8f9;
+  --accent-light: rgba(6, 182, 212, 0.2);
+  --accent-glow: rgba(6, 182, 212, 0.45);
+  
+  --sidebar-bg: rgba(16, 6, 30, 0.8);
+  --text-primary: #fae8ff;
+  --text-secondary: #f5d0fe;
+  --text-muted: #e879f9;
+}
+
+/* Theme 7: Sakura Sunset */
+[data-theme="sakura"] {
+  --bg-gradient: linear-gradient(135deg, #2a081a 0%, #4a1525 35%, #7a2238 70%, #a83248 100%);
+  --app-bg: #1c0512;
+  --card-bg: rgba(60, 20, 35, 0.7);
+  --card-border: rgba(255, 182, 193, 0.2);
+  --card-glow: rgba(244, 114, 182, 0.25);
+  
+  --header-gradient: linear-gradient(135deg, #fb7185 0%, #f43f5e 50%, #fda4af 100%);
+  --accent-color: #fb7185;
+  --accent-hover: #fda4af;
+  --accent-light: rgba(251, 113, 133, 0.18);
+  --accent-glow: rgba(251, 113, 133, 0.45);
+  
+  --sidebar-bg: rgba(28, 5, 18, 0.75);
+  --text-primary: #fff1f2;
+  --text-secondary: #fecdd3;
+  --text-muted: #fda4af;
+}
+
+/* Theme 8: Matcha Zen */
+[data-theme="matcha"] {
+  --bg-gradient: linear-gradient(135deg, #062017 0%, #0d3829 40%, #15523d 70%, #1e7054 100%);
+  --app-bg: #04140e;
+  --card-bg: rgba(13, 56, 41, 0.7);
+  --card-border: rgba(167, 243, 208, 0.2);
+  --card-glow: rgba(52, 211, 153, 0.25);
+  
+  --header-gradient: linear-gradient(135deg, #10b981 0%, #059669 50%, #34d399 100%);
+  --accent-color: #34d399;
+  --accent-hover: #6ee7b7;
+  --accent-light: rgba(52, 211, 153, 0.18);
+  --accent-glow: rgba(52, 211, 153, 0.45);
+  
+  --sidebar-bg: rgba(4, 20, 14, 0.75);
+  --text-primary: #ecfdf5;
+  --text-secondary: #a7f3d0;
+  --text-muted: #6ee7b7;
+}
+
+/* Theme 9: Cyber Lavender */
+[data-theme="cyber"] {
+  --bg-gradient: linear-gradient(135deg, #140b2e 0%, #281259 40%, #441c84 70%, #6326b8 100%);
+  --app-bg: #0e0722;
+  --card-bg: rgba(40, 18, 89, 0.7);
+  --card-border: rgba(192, 132, 252, 0.25);
+  --card-glow: rgba(192, 132, 252, 0.3);
+  
+  --header-gradient: linear-gradient(135deg, #a855f7 0%, #c084fc 50%, #38bdf8 100%);
+  --accent-color: #38bdf8;
+  --accent-hover: #7dd3fc;
+  --accent-light: rgba(56, 189, 248, 0.18);
+  --accent-glow: rgba(56, 189, 248, 0.45);
+  
+  --sidebar-bg: rgba(14, 7, 34, 0.75);
+  --text-primary: #f5f3ff;
+  --text-secondary: #ddd6fe;
+  --text-muted: #c084fc;
+}
+
+/* Theme 10: Midnight Obsidian */
+[data-theme="midnight"] {
+  --bg-gradient: linear-gradient(135deg, #09090b 0%, #18181b 40%, #27272a 70%, #3f3f46 100%);
+  --app-bg: #09090b;
+  --card-bg: rgba(24, 24, 27, 0.85);
+  --card-border: rgba(255, 255, 255, 0.12);
+  --card-glow: rgba(255, 255, 255, 0.1);
+  
+  --header-gradient: linear-gradient(135deg, #f43f5e 0%, #fb7185 50%, #e11d48 100%);
+  --accent-color: #f43f5e;
+  --accent-hover: #fb7185;
+  --accent-light: rgba(244, 63, 94, 0.15);
+  --accent-glow: rgba(244, 63, 94, 0.35);
+  
+  --sidebar-bg: rgba(9, 9, 11, 0.85);
+  --text-primary: #fafafa;
+  --text-secondary: #e4e4e7;
+  --text-muted: #a1a1aa;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--app-bg);
+  color: var(--text-primary);
+  min-height: 100vh;
+  overflow-x: hidden;
+  position: relative;
+  -webkit-font-smoothing: antialiased;
+}
+
+#canvas-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Full-Screen Dashboard Layout (Google Keep Style) */
+.fullscreen-app {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  width: 100vw;
+  min-height: 100vh;
+  background: var(--bg-gradient);
+}
+
+/* Collapsible Left Sidebar Navigation */
+.sidebar-container {
+  background: var(--sidebar-bg);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-right: 1px solid var(--card-border);
+  display: flex;
+  flex-direction: column;
+  transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 50;
+  flex-shrink: 0;
+}
+
+.sidebar-container.expanded {
+  width: 260px;
+}
+
+.sidebar-container.compact {
+  width: 72px;
+}
+
+/* Sidebar Nav Items */
+.sidebar-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 18px;
+  border-radius: 0 24px 24px 0;
+  margin-right: 12px;
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+  width: calc(100% - 12px);
+  text-align: left;
+}
+
+.sidebar-nav-item:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text-primary);
+}
+
+.sidebar-nav-item.active {
+  background: var(--header-gradient);
+  color: #ffffff;
+  box-shadow: 0 4px 15px var(--accent-glow);
+}
+
+/* Main Dashboard Workspace Content */
+.main-workspace {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  height: 100vh;
+  overflow-y: auto;
+  padding: 1.5rem 2rem 3rem 2rem;
+}
+
+/* Top Global Header Bar */
+.top-dashboard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.8rem;
+  flex-wrap: wrap;
+}
+
+.brand-title-full {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1.8rem;
+  font-weight: 800;
+  background: var(--header-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Search Bar Full Width */
+.global-search-bar {
+  flex: 1;
+  max-width: 650px;
+  position: relative;
+}
+
+.global-search-input {
+  width: 100%;
+  padding: 12px 16px 12px 42px;
+  border-radius: 16px;
+  border: 1px solid var(--card-border);
+  background: rgba(0, 0, 0, 0.3);
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  outline: none;
+  backdrop-filter: blur(12px);
+  transition: all 0.2s ease;
+}
+
+.global-search-input:focus {
+  border-color: var(--accent-color);
+  box-shadow: 0 0 15px var(--accent-glow);
+}
+
+/* Glassmorphism Card Base */
+.glass-panel {
+  background: var(--card-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--card-border);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.15), 0 0 25px var(--card-glow);
+  border-radius: 24px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-panel:hover {
+  border-color: rgba(255, 255, 255, 0.25);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.25), 0 0 35px var(--card-glow);
+}
+
+/* Masonry Multi-Column Grid for Google Keep style Cards */
+.masonry-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+  width: 100%;
+}
+
+.icon-btn {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: var(--text-primary);
+  width: 42px;
+  height: 42px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  backdrop-filter: blur(8px);
+}
+
+.icon-btn:hover {
+  background: var(--accent-light);
+  border-color: var(--accent-color);
+  color: var(--accent-color);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px var(--accent-glow);
+}
+
+/* Header Card */
+.header-card {
+  background: var(--header-gradient);
+  border-radius: 20px 20px 0 0;
+  padding: 1.8rem 1.5rem 1.5rem 1.5rem;
+  text-align: center;
+  color: #ffffff;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.date-title {
+  font-size: 1.8rem;
+  font-weight: 800;
+  margin-bottom: 0.2rem;
+}
+
+.date-sub {
+  font-size: 0.95rem;
+  font-weight: 500;
+  opacity: 0.9;
+  margin-bottom: 1.2rem;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  background: rgba(0, 0, 0, 0.18);
+  backdrop-filter: blur(10px);
+  padding: 12px;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.stat-number {
+  font-size: 1.4rem;
+  font-weight: 800;
+}
+
+.stat-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  opacity: 0.9;
+}
+
+/* Modals */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(5, 3, 15, 0.75);
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.modal-content {
+  width: 100%;
+  max-width: 480px;
+  border-radius: 24px;
+  padding: 1.8rem;
+  position: relative;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 768px) {
+  .sidebar-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+  }
+  .main-workspace {
+    padding: 1rem;
+  }
+  .global-search-bar {
+    max-width: 100%;
+    order: 3;
+    width: 100%;
+  }
+}
